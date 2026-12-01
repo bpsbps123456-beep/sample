@@ -16,4 +16,4 @@ npm start
 
 기본 주소는 `http://localhost:8787`입니다. 자동 검사는 앱 폴더에서 `npm test`로 실행합니다. 브라우저 검사를 처음 준비할 때는 `npm install --no-save --package-lock=false playwright`와 `npx playwright install chromium`을 실행합니다.
 
-커밋과 푸시는 `C:\game\mungcamp`에서 진행합니다. 배포 연결은 기존 GitHub 저장소와 운영 브랜치를 유지하며, 새 위치에서도 앱 하위 폴더를 평탄화하거나 Render Root Directory를 바꾸지 않습니다. 저장소에 함께 있던 `classsheet`는 기존 경로를 유지합니다.
+커밋과 푸시는 `C:\game\mungcamp`에서 진행합니다. 배포 연결은 기존 GitHub 저장소와 운영 브랜치를 유지하며, 새 위치에서도 앱 하위 폴더를 평탄화하거나 Render Root Directory를 바꾸지 않습니다.
